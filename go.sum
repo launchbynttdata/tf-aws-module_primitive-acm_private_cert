@@ -28,8 +28,8 @@ github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18 h1:L2IWjWujCWZViuktoi
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18/go.mod h1:M1YiJY9APHQWNsbfZ5P19+VU1pLgOUQUaMavXhYDauk=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.18 h1:YdBLIpzOM6iZenOVQTQLnu9MwsK9ljCL1RCiDqcRo3s=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.18/go.mod h1:VZtUuyLKuy3LQ5NYtFSwMWzMM8SDlH79xqdBfXxAjOQ=
-github.com/aws/aws-sdk-go-v2/service/acm v1.55.1 h1:nhWFRdKXzFxmnlzoqZjTuBl9OuKZ6XzmR+ehNDllJjA=
-github.com/aws/aws-sdk-go-v2/service/acm v1.55.1/go.mod h1:HhkBNwb9bPIiuezEiDD2Rs+BWw8MX1LkpdStlgvt0gY=
+github.com/aws/aws-sdk-go-v2/service/acm v1.56.0 h1:c6ErBISdyOTAlNWBiKve6TfRypfBVdhV4zFI3L32gUY=
+github.com/aws/aws-sdk-go-v2/service/acm v1.56.0/go.mod h1:HhkBNwb9bPIiuezEiDD2Rs+BWw8MX1LkpdStlgvt0gY=
 github.com/aws/aws-sdk-go-v2/service/autoscaling v1.66.1 h1:kGlbhb5GMfkP/bcqcbt3oDi50kwDTpRmNzYUY9LqbLk=
 github.com/aws/aws-sdk-go-v2/service/autoscaling v1.66.1/go.mod h1:z45kurrOonQepd3SN5LIgropAn1NGHwBn1yOMF+QVFU=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.69.1 h1:2ANEV0YkO/NlWxVmHBui7w7NE3lHW2sJji+OtjKJwck=
